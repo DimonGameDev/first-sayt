@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="MAP.css"> -->
+    <link rel="stylesheet" href="page3.css">
+    <!-- <link rel="stylesheet" href="../public/window4/style4.css"> -->
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <!-- верхня лінія -->
+        <div class="topLine">
+            <!-- прапор -->
+            <div class="itemsTopLine">
+                <div class="FlagColorPlayer">
+                    <div class="flagTopNumberPlayer"></div>
+                    <div class="flagCenter">
+                        <div class="cauntNowUnits">0</div>/
+                        <div class="maxUnits"></div>
+                    </div>
+                    <div class="flagBottom">
+                        <img class="imgGold" src="../../img/map/infoTablo/gold/gold.jpg" />
+                        <div class="goldNumber"></div>
+                    </div>
+                </div>
+            </div>
+            <!-- картинка -->
+            <div class="itemsTopLine">
+                <div class="cellImgInfo">
+                    <img src="../../img/map/grass/grass.jpg"/>
+                    <img class="imgArmor" src="../../img/map/infoTablo/armor/armor.jpg"/>
+                    <div class="tabloPlusArmor"></div>
+                   </div>
+            </div>
+            <div class="itemsTopLine">
+                    <div class="daniUnits">
+                        <span class="daniUnitsName"></span>
+                    </div>
+                   
+                    <div class="daniUnits">Step :
+                        <span class="daniUnitsStep"></span>
+                    </div>
+                   
+                    <div class="daniUnits">Range :
+                        <span class="daniUnitsRange"></span>
+                    </div>
+            </div>
+            <div class="itemsTopLine">
+                
+                         <div class="daniUnits">
+                            <img src="../../img/map/infoTablo/armor/armor.jpg" />
+                            <span class="daniUnitsArmor"></span>
+                        </div>
+                        <div class="daniUnits hp">
+                            <img src="../../img/map/infoTablo/HP/hp.jpg" />
+                            <span class="daniUnitsHp"></span>
+                            <span class="daniUnitsHpNew"></span>
+                        </div>
+                        <div class="daniUnits">
+                            <img src="../../img/map/infoTablo/swords/swords.jpg" /> 
+                            <span class="daniUnitsAtack"></span>
+                        </div>
+                
+            </div>
+            <!-- settings -->
+            <div class="itemsTopLine">
+                settings
+            </div>
+        </div>
+        <div class="window">
+            <!-- модальне вікно накладених ефекти юнітів -->
+            <div class="modalEfectUnits">
+                <div class="modEfeUnitsTopLine">
+                    Накладені ефекти :
+                    <div class="BoxModEfeUnitsTopLineClose">
+                        <img src="../../img/map/infoTablo/swords/swords.jpg" />
+                    </div>
+                </div>
+                <div class="modEfeUnitsItemsContainer">
+                    <div class="modEfeUnitsItems"> 
+                        <div class="modEfeUnitsItemsTitle">
+                            <img src="../../img/map/infoTablo/swords/swords.jpg" />
+                            <span>Назва ефекту</span>
+                            
+                            <div class="modEfeUnitsItmsColdwin">3</div>
+                        </div>
+                        <div class="modEfeUnitsItemsDescription">Опис ефекту</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- модальне вікно героїв -->
+            <div class="modalEfectHeroes">
+                <div class="modEfeHeroesTopLine">
+                    <div class="modEfeHerShoseHeroes">
+                        <img id="heroImgHero-1" src="../../img/heroes/heroesList/artemis/artemis.jpg" />
+                        <img id="heroImgHero-2" src="../../img/heroes/heroesList/artemis/artemis.jpg" />
+                        <img id="heroImgHero-3" src="../../img/heroes/heroesList/artemis/artemis.jpg" />
+                    </div>
+                    <span class="modEfeHerNameHeroes">імя героя</span> 
+                    <div class="BoxModEfeHeroesTopLineClose">
+                        <img src="../../img/map/infoTablo/swords/swords.jpg" />
+                    </div>
+                </div>
+                <div class="modEfeHerCenterLine">
+                    <div class="modEfeHerCenterLeft">
+                        <img src="../../img/heroes/heroesList/artemis/artemis.jpg" />
+                    </div>
+                    <div class="modEfeHerCenterRight">
+                        <div class="modEfeHerCenterRightTop">
+                            <div class="modEfeHerItemStep">
+                                Step :
+                                <span>10</span>
+                            </div>
+                            <div class="modEfeHerItemRange">
+                                Range :
+                                <span>10</span>
+                            </div>
+                        </div>
+                        <div class="modEfeHerCenterRightCenter">
+                            <div class="modEfeHerItemAttack">
+                                <img src="../../img/map/infoTablo/swords/swords.jpg" />
+                                <span>10</span>
+                            </div>
+                            <div class="modEfeHerItemHp">
+                                <img src="../../img/map/infoTablo/HP/hp.jpg" />
+                                <span>100</span>/
+                                <span class="modEfeHerItemHpNew">100</span>
+                            </div>
+                            <div class="modEfeHerItemArmor">
+                                <img src="../../img/map/infoTablo/armor/armor.jpg" />
+                                <span>10</span>
+                            </div>
+                        </div>
+                        <div class="modEfeHerCenterRightBottom">
+                            <div class="modEfeHerItemCriticalStrike">
+                                шанс кріта:
+                                <span>10%</span>
+                            </div>
+                            <div class="modEfeHerItemCriticalBlow">
+                                Удар :
+                                <span>10</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="modEfeHerTextLine">
+                    <div class="modEfeHerTextLineTitle">
+                        <div class="modEfeHerTextLineTitleImg">
+                            <img id="heroImgEfect-1" src="../../img/heroes/heroesList/artemis/artemis.jpg" />
+                            <img id="heroImgEfect-2" src="../../img/heroes/heroesList/artemis/artemis.jpg" />
+                            <img id="heroImgEfect-3" src="../../img/heroes/heroesList/artemis/artemis.jpg" />
+                            <img id="heroImgEfect-4" src="../../img/heroes/heroesList/artemis/artemis.jpg" />
+                        </div>
+                        <span>назва здібності</span>
+                    </div>
+                    <div class="modEfeHerTextLineDescription">
+                        <span>Стриляє далеко і на так довго шо над аш укать а хрен найдеш</span>
+                    </div>
+                </div>
+                <div class="modEfeHerTextLineBottom">
+                    <div class="modEfeHerLinBotItem">
+                        <div class="modEfeHerLinBotItemTop">
+                            Рівень 1
+                            <span id="efectHeroBtn-1" class="modEfeHerActiveBtn" data-level="1">Активація</span>
+                        </div>
+                        <div  class="modEfeHerLinBotItemBottomText">
+                            <span id="efectHeroText-1">Опис рівня тут буде опис рівня і можна було і попроще</span>
+                        </div>
+                    </div>
+                    <div class="modEfeHerLinBotItem">
+                        <div class="modEfeHerLinBotItemTop">
+                            Рівень 2
+                            <span id="efectHeroBtn-2" class="modEfeHerActiveBtn" data-level="2">Активація</span>
+                        </div>
+                        <div  class="modEfeHerLinBotItemBottomText">
+                            <span id="efectHeroText-2">Опис рівня тут буде о ріа було і попроще</span>
+                        </div>
+                    </div>
+                    <div class="modEfeHerLinBotItem">
+                        <div class="modEfeHerLinBotItemTop">
+                            Рівень 3
+                            <span id="efectHeroBtn-3"  class="modEfeHerActiveBtn" data-level="3">Активація</span>
+                        </div>
+                        <div  class="modEfeHerLinBotItemBottomText">
+                            <span id="efectHeroText-3">Опис рівня тут буде опис рівня</span>
+                        </div>
+                    </div>
+                    <div class="modEfeHerLinBotItem">
+                        <div class="modEfeHerLinBotItemTop">
+                            Рівень 4
+                            <span id="efectHeroBtn-4" class="modEfeHerActiveBtn" data-level="4">Активація</span>
+                        </div>
+                        <div  class="modEfeHerLinBotItemBottomText">
+                            <span id="efectHeroText-4">Опис рівня тут буде опис рівня
+                                Опис рівня тут буде опис рівня
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="overlay"></div>
+
+            <!-- модальне вікно інформації про ЮНІТІВ -->
+            <div class="ModalInfoUnits"> 
+                
+                <div class="LineNameRace">
+                 <div class="arrowLeft">назад</div>
+                 <div class="nameRase">Назва</div>
+                 <div class="arrowRight">вперед</div>
+                 <div class="closeWindows">закр</div>
+                 
+                </div>
+                
+                <div class="topContainer">
+                 
+                 <div class="boxImg">
+                  <img src="../../img/heroes/heroesList/artemis/artemis.jpg" />
+                 </div>
+                 
+                 <div class="boxNameText">
+                  <div class="boxNameUnit">
+                   <!-- <div class="arrowLeftUnits">назад</div> -->
+                   <div class="nameUnits">юніт</div>
+                   <!-- <div class="arrowRightUnits">вперед</div> -->
+                  </div>
+                  <div class="textUnit">
+                   <div class="dani">
+                    Дальність ходу: <span class="step"></span>
+                   </div>
+                   <div class="dani">Дальність атаки:  <span class="range"></span></div>
+                   <div class="dani">Броня: <span class="armor"></span></div>
+                   <div class="dani">Кількість хп: <span class="hp"></span></div>
+                   <div class="dani">Атака: <span class="attack"></span></div>
+                  </div>
+                 </div>
+                </div>
+                
+                <div class="centerContainer">
+                 <!-- <div class="BazaEfect">
+                  Базові можливості та ефекти
+                  
+                 </div> -->
+                 <div class="discripText">
+                  <p></p>
+                 </div>
+                 
+                </div>
+                
+                <div class="bottomContainer">
+                 
+                 <!-- <div class="leftSide"> -->
+                  
+                  <div class="nextLevel">
+                   <div class="lineNameMagic">
+                    <div class="imgBoxLevel leftSideOneImg">
+                     <img src=""/>
+                    </div>
+                    <div class="nameNextLevel leftSideOneName"></div>
+                    <div class="numberLevel leftSideOneNumber"></div>
+                   </div>
+                   <div class="discriptionLevel leftSideOneDescription"></div>
+                  </div>
+                  
+                  <div class="nextLevel"> 
+                   <div class="lineNameMagic">
+                    <div class="imgBoxLevel leftSideTwoImg">
+                     <img src=""/>
+                    </div>
+                    <div class="nameNextLevel leftSideTwoName"></div>
+                    <div class="numberLevel leftSideTwoNumber"></div>
+                   </div>
+                   <div class="discriptionLevel leftSideTwoDescription"></div>
+                  </div>
+                  
+                  
+                  <div class="nextLevel">
+                   <div class="lineNameMagic">
+                    <div class="imgBoxLevel leftSideThreeImg">
+                     <img src=""/>
+                    </div>
+                    <div class="nameNextLevel leftSideThreeName"></div>
+                    <div class="numberLevel leftSideThreeNumber"></div>
+                   </div>
+                   <div class="discriptionLevel leftSideThreeDescription"></div> 
+                  </div>
+                  
+                  
+                  <div class="nextLevel">
+                   <div class="lineNameMagic">
+                    <div class="imgBoxLevel leftSideFourImg">
+                     <img src=""/>
+                    </div>
+                    <div class="nameNextLevel leftSideFourName"></div>
+                    <div class="numberLevel leftSideFourNumber"></div>
+                   </div>
+                   <div class="discriptionLevel leftSideFourDescription"></div> 
+                  </div>
+                  
+                 <!-- </div> -->
+                 <!--закінчення лівого блоку -->
+                 
+                 
+                 <!-- <div class="rightSide"> -->
+                  
+                  <div class="nextLevel">
+                   <div class="lineNameMagic">
+                    <div class="imgBoxLevel RightOneImg">
+                     <img src=""/>
+                    </div>
+                    <div class="nameNextLevel RightOneName"></div>
+                    <div class="numberLevel RightOneNumber"></div>
+                   </div>
+                   <div class="discriptionLevel RightOneDescription"></div>
+                  </div>
+                  
+                  
+                  <div class="nextLevel">
+                   <div class="lineNameMagic">
+                    <div class="imgBoxLevel RightTwoImg">
+                     <img src=""/>
+                    </div>
+                    <div class="nameNextLevel RightTwoName"></div>
+                    <div class="numberLevel RightTwoNumber"></div>
+                   </div>
+                   <div class="discriptionLevel RightTwoDescription"></div>
+                  </div>
+                  
+                  
+                  <div class="nextLevel">
+                   <div class="lineNameMagic">
+                    <div class="imgBoxLevel RightThreeImg">
+                     <img src=""/>
+                    </div>
+                    <div class="nameNextLevel RightThreeName"></div>
+                    <div class="numberLevel RightThreeNumber"></div>
+                   </div>
+                   <div class="discriptionLevel RightThreeDescription"></div>
+                  </div>
+                  
+                  <div class="nextLevel">
+                   <div class="lineNameMagic">
+                    <div class="imgBoxLevel RightFourImg">
+                     <img src=""/>
+                    </div>
+                    <div class="nameNextLevel RightFourName"></div>
+                    <div class="numberLevel RightFourNumber"></div>
+                   </div>
+                   <div class="discriptionLevel RightFourDescription"></div>
+                  </div>
+                  
+                 <!-- </div> -->
+                 <!--закінчення правого блоку -->
+                 
+                </div>
+                
+                <!--закінчення bottomContainer -->
+                <div class="activationUpgrades">
+                  <div class="activationUpgradesCoin">100</div>
+                  <div class="activationUpgradesBtn">активація</div>
+                </div>
+                <div class="BazaCloseModal">закрить</div>
+                
+                <div class="modalBazaMethods">
+                
+                  <div class="bazaContent">
+                   <div class="imgBazaBox">
+                    <img src=""/>
+                   </div>
+                   <div class="bazaTextAndName">
+                    <div class="bazaName"></div>
+                    <div class="bazaText"></div>
+                   </div>
+                  </div>
+                  
+                  
+                </div>
+            </div>
+
+
+           <!-- кнопка покупки замку -->
+            <div class="btnBuyCastle">
+                <img src="../../img/map/btnCastleGold/btnCastleGold.jpg" />
+            </div>
+
+            <!-- кнопка покупки юніта в замку -->
+            <div class="ModalBtnBuyUnits">
+                <div class="topLineBtnBuyUnits">
+                   КУПИТИ
+                </div>
+                <div class="modalBtnBuyUnitsName">
+                    <span></span>
+                </div>
+            
+
+            </div>
+
+
+                <!-- модальне вікно ефекти всіх , вікно з ліва -->
+                <div class="ModalMagicUnits">
+                    <div class="modMagicItem">
+                        <img id="modMagicItem-1" src="../../img/map/infoTablo/swords/swords.jpg" />
+                    </div>
+                    <div class="modMagicItem">
+                        <img id="modMagicItem-2" src="../../img/map/infoTablo/swords/swords.jpg" />
+                    </div>
+                    <div class="modMagicItem">
+                        <img id="modMagicItem-3" src="../../img/map/infoTablo/swords/swords.jpg" />
+                    </div>
+                    <div class="modMagicItem">
+                        <img id="modMagicItem-4" src="../../img/map/infoTablo/swords/swords.jpg" />
+                    </div>
+                </div>
+
+                <!-- модальне вікно ефекти всіх , вікно з право -->
+                <div class="ModalMagicCentralBox">
+                    <div class="ModalMagicCentralBoxTopLine">
+                        <div class="ModMagicCenNameAbility">Жопа сраки</div>
+                        <div class="ModMagicCenNumLevel">1</div>
+                    </div>
+                    <div class="ModMagicCenBottomLine">
+                        <div class="ModMagicCenDescription">Опис ефекту</div>
+                        <div class="ModMagicCenNameType">Активне</div>
+                    </div>
+                    <div class="BtnModalMagicCentralActive">Активація</div>
+                </div>
+                
+                
+
+
+            <div class="map"> 
+            </div>
+        </div>
+
+      
+        <!-- нижня лінія -->
+        <div class="bottomLine">
+            <div id="BtnMagicUnitsTablo" class="itemsBottomLine">
+                <div>ефекти всіх</div>
+            </div>
+            <div id="BtnEfectUnitsTablo" class="itemsBottomLine">
+                <div>юнітів</div>
+            </div>
+            <div id="BtnEfectHeroesTablo" class="itemsBottomLine">
+                <div>Ефекти героїв</div>
+            </div>
+            <div id="BtnAttackTablo" class="itemsBottomLine">
+                <div>Атака</div>
+            </div>
+            <div id="BtnNextTablo" class="itemsBottomLine">
+                <div>Далі</div>
+            </div>
+            <div id="BtnNextMoveGameTablo" class="itemsBottomLine">
+                <div>Хід</div>
+            </div>
+
+            
+           <!-- МОДАЛЬНЕ ВІКНО МАГАЗИНУ -->
+<div class="ModalWindowsShop">
+    <div class="modalTopLine">
+        <div class="modalBtnLineInfo">інфо</div>
+        <div class="modalNameRace">Назва</div>
+        <div class="modalBtnLineClose">Закрити</div>
+    </div>
+
+    <div class="modalBottomLine">
+        <div class="scrollWrapper">
+            <div class="modalItem">
+                <div class="imgBoxModal">
+                    <img src=""/>
+                </div>
+                <div class="TEXTmodalBox">
+                    <div class="textBoxModalLeft">
+                        <div class="textModal">
+                            <span id="modalName">Дімон</span>
+                        </div>
+
+                        <div class="textModal">Хід: 
+                            <span id="modalStep">3</span>
+                        </div>
+                        <div class="textModal">Дальн.: 
+                            <span id="modalRange">1</span>
+                        </div>
+                    </div>
+                    <div class="textBoxModalRight">
+                        <div class="textModal modalArmor">
+                            <img src="../../img/map/infoTablo/armor/armor.jpg" />
+                            <span>20</span>
+                        </div>
+                        <div class="textModal modalHells">
+                            <img src="../../img/map/infoTablo/HP/hp.jpg"/>
+                            <span>100</span>
+                        </div>
+                        <div class="textModal modalAtacks">
+                            <img src="../../img/map/infoTablo/swords/swords.jpg" />
+                            <span>35</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modalCoin">230</div>
+            </div>
+        </div>
+    </div>
+</div>
+            
+        </div>  <!-- закриває bottomLine -->
+    </div>  <!-- закриває container -->
+
+
+    <script src="../../js/page3/globals/globals.js"></script> <!-- глобальні змінні -->
+
+    <script src="../../js/asset/abilities/abilities.js"></script>
+   
+
+    <script src="../../js/asset/units/upgradesUnit.js"></script>
+    <script src="../../js/asset/units/units.js"></script>
+    <script src="../../js/asset/abilities/copyAbilities.js"></script>
+
+    <script src="../../js/asset/heroes/heroesList.js"></script>
+    <script src="../../js/asset/heroes/heroesManaSystem.js"></script>
+
+    <script src="../../js/page3/mapData/map/gameLogicMap/shopHandler.js"></script>
+    <script src="../../js/page3/mapData/moveMap/moveMap.js"></script> <!--ходить по карті -->
+    <script src="../../js/page3/mapData/map/loadingMap.js"></script> <!--завантажує карту -->
+    <script src="../../js/page3/mapData/map/loadingHeroesOnMap.js"></script> <!--завантажує героїв на карту -->
+    
+    <script src="../../js/page3/mapData/map/gameLogicMap/cellClickHandler.js"></script> <!--обробник кліку на карті -->
+    <script src="../../js/page3/mapData/map/gameLogicMap/castleClickHandler.js"></script> <!--обробник кліку на замку -->
+    <script src="../../js/page3/mapData/map/gameLogicMap/nextTurn.js"></script> <!--наступний хід -->
+    <script src="../../js/page3/mapData/map/gameLogicMap/buyUnitsInCastle.js"></script> <!--покупка юніта в замку -->
+    <script src="../../js/page3/mapData/map/gameLogicMap/shopInfoModal.js"></script> <!--модальне вікно інформації про юніта -->
+
+
+    <script src="../../js/page3/mapData/map/gameLogicMap/unitSelection.js"></script> <!--вибір юніта -->
+    <script src="../../js/page3/mapData/map/mapData.js"></script>
+</body>
+</html>
